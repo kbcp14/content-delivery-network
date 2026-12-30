@@ -1,0 +1,12 @@
+﻿target/
+*.class
+*.jar
+*.jar.original
+uploads/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+client_downloads/*.zip
